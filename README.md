@@ -136,6 +136,7 @@
 - [parquet-cli-standalone](https://github.com/marcelmay/parquet-cli-standalone) - A JAR file for the parquet-cli tool which can be run without any dependencies.
 - [parquet-grep](https://github.com/hyparam/parquet-grep) - A CLI tool to search for strings in Parquet files.
 - [parquet-tools](https://pypi.org/project/parquet-tools/) - Python-based CLI tool for exploring parquet files (part of Apache Arrow).
+- [Shipit Parquet Tools](https://github.com/shipit-software/parquet-tools) - Python CLI for inspecting schema and footer metadata, previewing bounded rows, and exporting flat Parquet data to CSV.
 - [Spark](https://spark.apache.org/) - A multi-language engine for executing data engineering, data science, and machine learning on single-node machines or clusters.
 
 ### Desktop applications
