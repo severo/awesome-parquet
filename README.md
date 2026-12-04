@@ -170,6 +170,7 @@
 - [Parquet Viewer](https://parquet-viewer.xiangpeng.systems/) - View parquet files online.
 - [Parquet X-ray](https://huggingface.co/spaces/cfahlgren1/parquet-xray) - See how a Parquet file is laid out, byte by byte. Only the footer and indexes are downloaded.
 - [parquet.to](https://parquet.to) - Convert Parquet to and from CSV, JSON and Excel, with a viewer, SQL editor, chart builder and row editor.
+- [ParquetExport](https://parquetexport.com/) - Browser-local Parquet viewer and CSV/TSV converter powered by hyparquet, with exact INT64 BigInt formatting, fixed-scale decimals, nested JSON serialization, and footer metadata inspection.
 - [ParquetKit](https://parquetkit.com) - View, query with SQL, and convert Parquet files entirely in the browser, powered by DuckDB-Wasm and hyparquet.
 - [Parquetly](https://www.parquetly.com) - View Parquet files in the browser, with schema, row group and column chunk statistics, SQL via DuckDB-Wasm, and export to CSV or JSON, all without uploading the file.
 - [ParquetView](https://github.com/contentforge-press/parquetview) - Lightweight, mobile-friendly Parquet viewer and CSV/JSON converter; the file is parsed in the browser and never uploaded.
