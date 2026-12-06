@@ -193,6 +193,7 @@
 
 ### Educative resources
 
+- [Mock training-data schema drift fixtures](https://huggingface.co/datasets/rowcove/mock-training-schema-drift) - CC0 synthetic examples for checking Parquet field types, missing columns, and null values with expected results.
 - [ssphub](https://ssphub.github.io/ssphub-ateliers-parquet/) - Un atelier de l'Insee illustrant l'utilisation des données du recensement 🇫🇷 diffusées au format Parquet.
 
 ### Parquet engineering
