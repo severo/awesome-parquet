@@ -213,6 +213,7 @@
 - [F3](https://github.com/future-file-format/F3) - A data file format that is designed with efficiency, interoperability, and extensibility in mind.
 - [GeoParquet](https://geoparquet.org/) - Specification for storing geospatial vector data (point, line, polygon) in Parquet.
 - [Iceberg](https://iceberg.apache.org/) - A high-performance format for huge analytic tables that supports Parquet as one of its storage formats.
+- [Infino superfile](https://infino.ai/blog/search-index-inside-a-parquet-file/) - Parquet file with BM25 and vector index regions stored between the row groups and the footer, readable as plain Parquet by any reader.
 - [Lance](https://github.com/lancedb/lance) - Modern columnar data format for ML and LLMs.
 - [Nimble](https://github.com/facebookincubator/nimble) - File format for storage of large columnar datasets.
 - [ORC](https://orc.apache.org/) - Self-describing type-aware columnar file format designed for Hadoop workloads.
