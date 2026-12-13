@@ -193,6 +193,7 @@
 
 ### Educative resources
 
+- [Empty Parquet files: zero groups or one empty group?](https://kit.chcbz.net/tools/parquet-row-group-count-tieout/#empty-row-groups) - Compare two zero-row files with DuckDB and PyArrow using a reproducible footer exercise.
 - [ssphub](https://ssphub.github.io/ssphub-ateliers-parquet/) - Un atelier de l'Insee illustrant l'utilisation des données du recensement 🇫🇷 diffusées au format Parquet.
 
 ### Parquet engineering
