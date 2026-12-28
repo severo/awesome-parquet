@@ -149,6 +149,7 @@
 
 - [KoldStore](https://github.com/kalamdb/koldstore) - PostgreSQL tiered storage that moves historical rows to Parquet while keeping the original table fully queryable and supporting updates and deletes.
 - [nf-parquet](https://github.com/nextflow-io/nf-parquet) - A Nextflow plugin able to read and write parquet files.
+- [Parquet, CSV & JSONL Viewer for VS Code](https://github.com/NeuramanceHQ/vscode-parquet-csv-viewer) - Zero-dependency, zero-login local VS Code / Cursor extension for inspecting Apache Parquet, CSV, TSV, JSONL, and XLSX files with expression filtering and column statistics.
 
 ### Terminal UI
 
