@@ -174,6 +174,7 @@
 - [Parquetly](https://www.parquetly.com) - View Parquet files in the browser, with schema, row group and column chunk statistics, SQL via DuckDB-Wasm, and export to CSV or JSON, all without uploading the file.
 - [ParquetView](https://github.com/contentforge-press/parquetview) - Lightweight, mobile-friendly Parquet viewer and CSV/JSON converter; the file is parsed in the browser and never uploaded.
 - [Quak](https://manzt.github.io/quak) - A scalable data profiler for quickly scanning large tables.
+- [SnapApp Parquet Opener](https://snapapp.im/open-parquet-file) - Browser-local Parquet viewer and converter (Snappy, Gzip, Zstd) with schema inspection, filtering, and Excel, CSV, or JSON export with zero file uploads.
 
 ## Resources
 
