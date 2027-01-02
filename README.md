@@ -136,6 +136,7 @@
 - [parquet-cli-standalone](https://github.com/marcelmay/parquet-cli-standalone) - A JAR file for the parquet-cli tool which can be run without any dependencies.
 - [parquet-grep](https://github.com/hyparam/parquet-grep) - A CLI tool to search for strings in Parquet files.
 - [parquet-tools](https://pypi.org/project/parquet-tools/) - Python-based CLI tool for exploring parquet files (part of Apache Arrow).
+- [Rivet](https://github.com/rivet-lab/rivet) - Command-line tool that exports PostgreSQL, MySQL, SQL Server, Oracle and MongoDB to Parquet files, as full exports or change data capture. Written in Rust.
 - [Spark](https://spark.apache.org/) - A multi-language engine for executing data engineering, data science, and machine learning on single-node machines or clusters.
 
 ### Desktop applications
